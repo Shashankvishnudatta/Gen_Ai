@@ -1,0 +1,15 @@
+{
+    "name": null,
+    "input_variables": [
+        "text"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\n    please summarize the research paper in 10 lines with strict mode on  \"{text}\"\n    1. include all the mathematical equations in the paper\n    2. include all the tables in the paper\n    ",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}

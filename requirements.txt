@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-openai
+langchain-anthropic
+langchain-huggingface
+openai
+google-generativeai
+transformers
+huggingface-hub
+python-dotenv
+numpy
+scikit-learn
