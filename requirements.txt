@@ -10,3 +10,7 @@ huggingface-hub
 python-dotenv
 numpy
 scikit-learn
+beautifulsoup4
+torch
+langchain-community
+langchain pypdf
